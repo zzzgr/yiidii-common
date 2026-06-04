@@ -2,9 +2,9 @@ package cn.yiidii.framework.config;
 
 import cn.hutool.core.util.ArrayUtil;
 import lombok.extern.slf4j.Slf4j;
+import org.springframework.boot.autoconfigure.AutoConfiguration;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean;
 import org.springframework.context.annotation.Bean;
-import org.springframework.context.annotation.Configuration;
 import org.springframework.context.MessageSource;
 import org.springframework.context.support.ReloadableResourceBundleMessageSource;
 import org.springframework.core.io.Resource;
@@ -16,7 +16,7 @@ import java.util.HashSet;
 import java.util.Set;
 
 @Slf4j
-@Configuration(proxyBeanMethods = false)
+@AutoConfiguration
 public class CustomMessageSourceConfiguration {
 
     @Bean

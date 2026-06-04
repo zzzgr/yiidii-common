@@ -1,6 +1,7 @@
 package cn.yiidii.framework.config;
 
 import lombok.extern.slf4j.Slf4j;
+import org.springframework.boot.autoconfigure.AutoConfiguration;
 import org.springframework.context.annotation.Bean;
 import org.springframework.scheduling.annotation.EnableAsync;
 import org.springframework.scheduling.concurrent.ThreadPoolTaskExecutor;
@@ -14,6 +15,7 @@ import java.util.concurrent.ThreadPoolExecutor;
  * @since 1.0
  */
 @Slf4j
+@AutoConfiguration
 @EnableAsync
 public class ThreadPoolConfig {
 

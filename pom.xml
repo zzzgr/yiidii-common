@@ -13,15 +13,18 @@
     </modules>
 
     <properties>
-        <revision>2.1</revision>
+        <revision>3.0</revision>
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <spring.boot.version>2.7.18</spring.boot.version>
+        <spring-boot-dependencies.version>3.5.8</spring-boot-dependencies.version>
+        <spring-ai-bom.version>1.0.0</spring-ai-bom.version>
+        <spring-ai-alibaba-bom.version>1.0.0.4</spring-ai-alibaba-bom.version>
 
         <mysql.version>8.2.0</mysql.version>
-        <mybatisplus.version>3.5.4</mybatisplus.version>
+        <mybatisplus.version>3.5.15</mybatisplus.version>
+        <mapstruct-plus.version>1.5.0</mapstruct-plus.version>
         <sa-token.version>1.37.0</sa-token.version>
         <redisson.starter.version>3.45.1</redisson.starter.version>
 
@@ -41,7 +44,23 @@
             <dependency>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-dependencies</artifactId>
-                <version>${spring.boot.version}</version>
+                <version>${spring-boot-dependencies.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+
+            <dependency>
+                <groupId>org.springframework.ai</groupId>
+                <artifactId>spring-ai-bom</artifactId>
+                <version>${spring-ai-bom.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+
+            <dependency>
+                <groupId>com.alibaba.cloud.ai</groupId>
+                <artifactId>spring-ai-alibaba-bom</artifactId>
+                <version>${spring-ai-alibaba-bom.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
@@ -72,8 +91,19 @@
             </dependency>
             <dependency>
                 <groupId>com.baomidou</groupId>
-                <artifactId>mybatis-plus-boot-starter</artifactId>
+                <artifactId>mybatis-plus-spring-boot3-starter</artifactId>
                 <version>${mybatisplus.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.baomidou</groupId>
+                <artifactId>mybatis-plus-jsqlparser</artifactId>
+                <version>${mybatisplus.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>io.github.linpeilie</groupId>
+                <artifactId>mapstruct-plus-spring-boot-starter</artifactId>
+                <version>${mapstruct-plus.version}</version>
             </dependency>
 
             <dependency>
@@ -98,7 +128,7 @@
             <!-- Sa-Token-->
             <dependency>
                 <groupId>cn.dev33</groupId>
-                <artifactId>sa-token-spring-boot-starter</artifactId>
+                <artifactId>sa-token-spring-boot3-starter</artifactId>
                 <version>${sa-token.version}</version>
             </dependency>
             <dependency>
