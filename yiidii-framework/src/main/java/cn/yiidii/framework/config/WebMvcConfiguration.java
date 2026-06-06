@@ -7,7 +7,6 @@ import org.springframework.boot.autoconfigure.AutoConfiguration;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnWebApplication;
 import org.springframework.boot.web.servlet.FilterRegistrationBean;
 import org.springframework.context.annotation.Bean;
-import org.springframework.web.servlet.config.annotation.CorsRegistry;
 import org.springframework.web.servlet.config.annotation.InterceptorRegistry;
 import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
 
@@ -26,26 +25,10 @@ public class WebMvcConfiguration implements WebMvcConfigurer {
     @Bean
     public FilterRegistrationBean<RequestTraceFilter> requestTraceFilterRegistrationBean() {
         FilterRegistrationBean<RequestTraceFilter> registrationBean = new FilterRegistrationBean<>();
-        registrationBean.setFilter(new RequestTraceFilter(2048));
+        registrationBean.setFilter(new RequestTraceFilter());
         registrationBean.addUrlPatterns("/*");
         registrationBean.setOrder(Integer.MIN_VALUE);
         return registrationBean;
-    }
-
-    /**
-     * 开启跨域
-     */
-    @Override
-    public void addCorsMappings(CorsRegistry registry) {
-        // 设置允许跨域的路由
-        registry.addMapping("/**")
-                // 设置允许跨域请求的域名
-                .allowedOriginPatterns("*")
-                .allowedOrigins("*")
-                // 设置允许的方法
-                .allowedMethods("*")
-                // 跨域允许时间
-                .maxAge(3600);
     }
 
 }

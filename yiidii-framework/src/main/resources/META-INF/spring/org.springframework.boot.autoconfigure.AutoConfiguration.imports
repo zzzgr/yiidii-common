@@ -1,8 +1,7 @@
 cn.yiidii.framework.config.JacksonConfig
-cn.yiidii.framework.config.RedisConfig
 cn.yiidii.framework.config.WebMvcConfiguration
-cn.yiidii.framework.config.SaTokenConfiguration
 cn.yiidii.framework.config.CustomMessageSourceConfiguration
+cn.yiidii.framework.config.MybatisPlusConfig
+cn.yiidii.framework.config.SaTokenConfiguration
 cn.yiidii.framework.config.ThreadPoolConfig
 cn.yiidii.framework.web.exception.GlobalExceptionHandler
-cn.yiidii.framework.config.MybatisPlusConfig

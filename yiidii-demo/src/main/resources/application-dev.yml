@@ -1,0 +1,20 @@
+server:
+  port: ${DEMO_SERVER_PORT:1141}
+
+--- # 数据源配置
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: ${DEMO_DATASOURCE_USERNAME:root}
+    password: ${DEMO_DATASOURCE_PASSWORD:123465}
+    url: ${DEMO_DATASOURCE_URL:jdbc:mysql://localhost:3306/demo?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true}
+
+--- # redis配置
+spring:
+  data:
+    redis:
+      host: ${DEMO_REDIS_HOST:127.0.0.1}
+      port: ${DEMO_REDIS_PORT:6379}
+      database: ${DEMO_REDIS_DATABASE:0}
+      timeout: ${DEMO_REDIS_TIMEOUT:10s}
+      password: ${DEMO_REDIS_PASSWORD:123465}

@@ -10,6 +10,7 @@
     <packaging>pom</packaging>
     <modules>
         <module>yiidii-framework</module>
+        <module>yiidii-demo</module>
     </modules>
 
     <properties>
@@ -32,10 +33,6 @@
         <lombok.version>1.18.32</lombok.version>
         <hutool.version>5.8.27</hutool.version>
         <transmittable.version>2.12.1</transmittable.version>
-        <jsoup.version>1.15.1</jsoup.version>
-        <prometheus.version>1.10.0</prometheus.version>
-        <guava.version>31.1-jre</guava.version>
-        <xxl-job.version>2.4.0</xxl-job.version>
     </properties>
 
     <dependencyManagement>
@@ -116,13 +113,6 @@
                 <groupId>com.alibaba</groupId>
                 <artifactId>transmittable-thread-local</artifactId>
                 <version>${transmittable.version}</version>
-            </dependency>
-
-            <!-- xxl-job-core -->
-            <dependency>
-                <groupId>com.xuxueli</groupId>
-                <artifactId>xxl-job-core</artifactId>
-                <version>${xxl-job.version}</version>
             </dependency>
 
             <!-- Sa-Token-->

@@ -37,6 +37,7 @@ build/
 ### Mac OS ###
 .DS_Store
 
-yiidii-demo
 .flattened-pom.xml
 .idea
+.claude/
+CLAUDE.md
